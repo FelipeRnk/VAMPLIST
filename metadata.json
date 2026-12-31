@@ -1,0 +1,6 @@
+{
+  "name": "VAMP LIST — Assistente & Tarefas",
+  "description": "To-Do List minimalista e sombria com assistente pessoal de IA Jarvis Vamp integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
